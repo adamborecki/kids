@@ -9,6 +9,7 @@
     "players": {"solo": "👤 Solo", "group": "👥 Group"},
     "ages": [6, 7, 8, 9, 10, 11]
   },
+  "starter": {"title": "Best 12 to Start", "intro": "Never tried any of these? **Start here.** ⭐\n\n✅ No grown-up tools\n✅ 25 minutes or less\n✅ Little or no cleanup\n✅ Stuff every house has\n\n🛒 **All you need:** paper · pens or crayons · tape · string · an empty tissue box · 2 toilet paper rolls · an egg carton · tissues\n\n🖊️ No 4-color pen? **Any pens or crayons work.**", "picks": ["four-color-pen/squiggle-game", "tissue-box/box-basketball", "four-color-pen/pixel-art", "tissue-box/feely-box", "four-color-pen/speed-sketch", "four-color-pen/hand-illusion", "four-color-pen/dots-and-boxes", "tissue-box/tissue-parachute", "paper-towel-roll/binoculars", "egg-carton/carton-toss", "four-color-pen/doodle-patterns", "tissue-box/question-box"]},
   "categories": [
     {
       "id": "spray-bottle",

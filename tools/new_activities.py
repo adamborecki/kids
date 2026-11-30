@@ -80,7 +80,10 @@ def write_catalog(catalog):
     sc = catalog["scales"]
     lines = ["{", f'  "title": {d(catalog["title"])},', '  "scales": {']
     lines += [f"    {d(k)}: {d(v)}" + ("," if i < len(sc) - 1 else "") for i, (k, v) in enumerate(sc.items())]
-    lines += ["  },", '  "categories": [']
+    lines += ["  },"]
+    if "starter" in catalog:
+        lines.append(f'  "starter": {d(catalog["starter"])},')
+    lines.append('  "categories": [')
     cats = catalog["categories"]
     for ci, cat in enumerate(cats):
         lines.append("    {")

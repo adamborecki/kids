@@ -5,6 +5,9 @@ Writes print/letter/*.docx and print/a4/*.docx:
   <category>--<activity>.docx   one activity
   <category>--all.docx          a whole category booklet
   fun-drawer-everything.docx    everything
+  starter-12.docx + .pdf        the "Best 12" PRINT ME pack (needs LibreOffice for the PDF)
+
+Rebuild just the Best 12 pack:  python3 tools/build_docx.py --starter
 
 Needs: pandoc, python-docx.   Run:  python3 tools/build_docx.py
 Category pictures come from img/png/*.png (make them with: node tools/render_png.js).
@@ -12,6 +15,7 @@ Category pictures come from img/png/*.png (make them with: node tools/render_png
 import json
 import re
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -101,6 +105,40 @@ def everything_md():
     return "\n\n".join([cover] + [category_md(c) for c in CATALOG["categories"]])
 
 
+SITE = "adamborecki.github.io/kids"
+STARTER_DROP = ("Why It Works", "Cleanup")  # the PRINT ME pack keeps it short; the website has everything
+
+
+def starter_md():
+    st = CATALOG["starter"]
+    picks = []
+    for pick in st["picks"]:
+        c_id, a_id = pick.split("/")
+        cat = next(c for c in CATALOG["categories"] if c["id"] == c_id)
+        picks.append((cat, next(a for a in cat["activities"] if a["id"] == a_id)))
+    def short(a):
+        b = badges(a)
+        return f'⏱️ {a.get("time") or str(a["minutes"]) + " min"} · {b["players"]} · {b["ages"]}'
+    rows = "\n".join(f'| {i} | {a["emoji"]} **{a["name"]}** | {short(a)} | ⬜ |'
+                     for i, (_, a) in enumerate(picks, 1))
+    cover = (f'# ⭐ {st["title"]}\n\n{st["intro"]}\n\n'
+             f'## 📋 The 12\n\n| # | Activity | Quick facts | Tried it |\n|---|---|---|---|\n{rows}\n\n'
+             f'🌐 Science facts, grown-up notes and 188 more activities: **{SITE}**\n')
+    parts = [cover]
+    for i, (cat, act) in enumerate(picks, 1):
+        text = activity_md(cat, act)
+        text = text.replace(f'# {act["emoji"]} {act["name"]}', f'# {i}. {act["emoji"]} {act["name"]}', 1)
+        chunks = re.split(r"(?m)^(?=## )", text)
+        parts.append("".join(ch for ch in chunks if not any(ch.startswith(f"## ") and d in ch.split("\n", 1)[0] for d in STARTER_DROP)))
+    return "\n\n".join(parts)
+
+
+def to_pdf(docx_path):
+    """Convert with LibreOffice; the PDF lands next to the .docx."""
+    subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(docx_path.parent), str(docx_path)],
+                   check=True, capture_output=True)
+
+
 # ---------- docx helpers ----------
 
 def set_borders(tbl, color="9AA3B2", size=8, style="single"):
@@ -139,6 +177,8 @@ def box_table(doc, para, labels, cols, height):
     for row in tbl.rows:
         row.height = Inches(height)
         row.height_rule = WD_ROW_HEIGHT_RULE.AT_LEAST
+        no_split = OxmlElement("w:cantSplit")  # never cut a drawing box across two pages
+        row._tr.get_or_add_trPr().append(no_split)
     para._p.addprevious(tbl._tbl)
     para._p.getparent().remove(para._p)
 
@@ -177,7 +217,13 @@ def reference_doc(paper, path):
     doc.save(str(path))
 
 
-def full_width(tbl, first_col_pct=None):
+COLUMN_PCTS = {  # tables whose columns shouldn't be split evenly, keyed by header row
+    ("Activity", "Badges"): [30, 70],
+    ("#", "Activity", "Quick facts", "Tried it"): [6, 38, 44, 12],
+}
+
+
+def full_width(tbl, pcts=None):
     """Stretch a table across the page (worksheets get more writing room)."""
     tblPr = tbl._tbl.tblPr
     for old in tblPr.findall(qn("w:tblW")):
@@ -191,8 +237,8 @@ def full_width(tbl, first_col_pct=None):
     if cols:
         page = 10000  # twentieths of a point; only the ratio matters with pct width
         widths = [page // len(cols)] * len(cols)
-        if first_col_pct and len(cols) == 2:
-            widths = [page * first_col_pct // 100, page * (100 - first_col_pct) // 100]
+        if pcts and len(pcts) == len(cols):
+            widths = [page * pct // 100 for pct in pcts]
         for col, wd in zip(cols, widths):
             col.set(qn("w:w"), str(wd))
         for row in tbl.rows:
@@ -206,14 +252,14 @@ def full_width(tbl, first_col_pct=None):
                 tcPr.insert(0, tcW)
 
 
-def finish(path):
+def finish(path, printable_break=True):
     doc = Document(str(path))
     for tbl in doc.tables:
         set_borders(tbl)
         for cell in tbl.rows[0].cells:
             shade(cell)
         header = [c.text.strip() for c in tbl.rows[0].cells]
-        full_width(tbl, 30 if header == ["Activity", "Badges"] else None)
+        full_width(tbl, COLUMN_PCTS.get(tuple(header)))
     first_h1 = True
     for para in list(doc.paragraphs):
         text = para.text.strip()
@@ -222,7 +268,7 @@ def finish(path):
             if not first_h1:
                 para.paragraph_format.page_break_before = True
             first_h1 = False
-        elif style == "Heading 2" and "Printable" in text:
+        elif style == "Heading 2" and "Printable" in text and printable_break:
             para.paragraph_format.page_break_before = True
         elif text.startswith("DRAWBOX::"):
             _, size, label = text.split("::", 2)
@@ -238,22 +284,28 @@ def finish(path):
     doc.save(str(path))
 
 
-def build(md_text, out, ref):
+def build(md_text, out, ref, printable_break=True):
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False) as f:
         f.write(prep(md_text))
     subprocess.run(["pandoc", f.name, "-f", "gfm+hard_line_breaks", "-t", "docx",
                     "--reference-doc", str(ref), "-o", str(out)], check=True)
     Path(f.name).unlink()
-    finish(out)
+    finish(out, printable_break)
 
 
-def main():
+def main(starter_only=False):
     with tempfile.TemporaryDirectory() as tmp:
         for paper in PAPERS:
             ref = Path(tmp) / f"ref-{paper}.docx"
             reference_doc(paper, ref)
             outdir = ROOT / "print" / paper
+            if "starter" in CATALOG:
+                build(starter_md(), outdir / "starter-12.docx", ref, printable_break=False)
+                to_pdf(outdir / "starter-12.docx")
+            if starter_only:
+                print(f"✅ {paper}: starter-12.docx + .pdf")
+                continue
             for cat in CATALOG["categories"]:
                 for act in cat["activities"]:
                     build(activity_md(cat, act), outdir / f'{cat["id"]}--{act["id"]}.docx', ref)
@@ -263,4 +315,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(starter_only="--starter" in sys.argv)
