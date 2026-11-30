@@ -3,47 +3,33 @@
 Fill in squares to make a picture — like a **video game!** 🎮
 
 ## 🧰 Gather
-- [ ] 🖊️ 4-color pen
-- [ ] 📄 The pixel grid (printable) or graph paper
+- [ ] 🖍️ Markers or crayons — red, green, blue, and black (any colors work — make it your way!)
+- [ ] 📄 The pixel grids (printable: 4 grids, 2 per page) — or graph paper
+- [ ] 📏 A ruler or a sticky note, to keep your place
 
 ## 👣 Steps
-### 1️⃣ Pick a picture 👀
-Start with the ❤️ heart below. It's the easiest!
+### 1️⃣ Pick a pattern 👀
+Start with the ❤️ heart. It's the easiest!
 
-### 2️⃣ Find the top row ⬆️
-Look at the first row of the pattern.
+<img class="sheet" src="img/sheets/pixel-patterns.png" alt="Patterns to copy: heart, tree, fish" data-in="6.4">
 
-### 3️⃣ Color the matching squares 🖊️
-Click the right color. Fill the square. **Scribble it full!**
+### 2️⃣ Start at the top row ⬆️
+Look at the top row of the pattern. Put your ruler under it.
+
+### 3️⃣ Color the same squares 🖍️
+Find the same squares on your grid. Color them in. **Scribble them full!**
 
 ### 4️⃣ Next row ⬇️
-Go row by row. Use a finger to keep your place 👆
+Move the ruler down one row. Keep going!
 
 ### 5️⃣ Step back… 🤩
 It's a picture!
 
-### ❤️ Heart (red)
-⬜🟥🟥⬜🟥🟥⬜
-🟥🟥🟥🟥🟥🟥🟥
-🟥🟥🟥🟥🟥🟥🟥
-⬜🟥🟥🟥🟥🟥⬜
-⬜⬜🟥🟥🟥⬜⬜
-⬜⬜⬜🟥⬜⬜⬜
-
-### 🌲 Tree (green + black)
-⬜⬜⬜🟩⬜⬜⬜
-⬜⬜🟩🟩🟩⬜⬜
-⬜🟩🟩🟥🟩🟩⬜
-🟩🟩🟩🟩🟩🟩🟩
-⬜⬜⬜⬛⬜⬜⬜
-⬜⬜⬜⬛⬜⬜⬜
-
-### 🐟 Fish (blue + black)
-⬜⬜🟦🟦🟦⬜⬜⬜🟦
-⬜🟦🟦🟦🟦🟦⬜🟦🟦
-🟦⬛🟦🟦🟦🟦🟦🟦⬜
-⬜🟦🟦🟦🟦🟦⬜🟦🟦
-⬜⬜🟦🟦🟦⬜⬜⬜🟦
+## 👫 Two Kids
+- 📄 Each kid gets **their own grids** — the printable has 4 (2 each).
+- 🎨 Same pattern, different colors? Compare at the end. Both are great!
+- 🤝 **Team mode:** one kid reads the squares out loud ("Row A: squares 2 and 3!"), the other colors. Then switch.
+- 🙅 No coloring on someone else's grid unless they say yes.
 
 ## 🎚️ By Age
 🎂 Pick the age. Every age can do the main steps — this is the **extra challenge**.
@@ -77,26 +63,15 @@ Count how many characters you saved. Computers shrink images with this trick (it
 
 ## 🛟 Grown-Up Notes
 - 👆 A ruler or sticky note under the current row helps a lot.
-- ⬜ "White" means leave it empty.
-- 🟩 Ballpoint fills slowly — little kids can do an X or a dot instead of full coloring.
+- ⬜ White squares mean "leave it empty."
+- 🖍️ Markers fill fastest. Little kids can draw an X or a dot instead of coloring the whole square.
 
 ## 🧽 Cleanup
-click the pen closed! 🖊️
+caps back on the markers! 🖍️
 
 ## 🖨️ Printable
-### 🟥 Pixel Grid
+<img class="sheet" src="img/sheets/pixel-grid-x2.png" alt="Two blank 10 by 10 pixel grids" data-in="3.6">
 
-|   | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| **A** | | | | | | | | | | |
-| **B** | | | | | | | | | | |
-| **C** | | | | | | | | | | |
-| **D** | | | | | | | | | | |
-| **E** | | | | | | | | | | |
-| **F** | | | | | | | | | | |
-| **G** | | | | | | | | | | |
-| **H** | | | | | | | | | | |
-| **I** | | | | | | | | | | |
-| **J** | | | | | | | | | | |
+<div class="page-break"></div>
 
-✏️ **My picture is a:** ______________________
+<img class="sheet" src="img/sheets/pixel-grid-x2.png" alt="Two blank 10 by 10 pixel grids" data-in="3.6">

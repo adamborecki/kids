@@ -3,25 +3,30 @@
 Two tubes + tape = **binoculars!** 🔭 Now go spot some birds. 🐦
 
 ## 🧰 Gather
-- [ ] 🧻 2 toilet paper rolls (or 1 paper towel roll cut in half)
+- [ ] 🧻 4 toilet paper rolls — 2 per kid (or 2 paper towel rolls cut in half, or paper rolled into tubes and taped)
 - [ ] 🟨 Tape
-- [ ] 🖍️ Markers or stickers
-- [ ] 🧶 String or yarn (for the neck strap)
-- [ ] ✂️ Hole punch or pencil
+- [ ] 🖍️ Markers, crayons, or stickers
+- [ ] 🧶 String for a neck strap — optional (read the safety tip first)
+- [ ] ✏️ A pencil or hole punch, to poke strap holes
 
 ## 👣 Steps
-
 ### 1️⃣ Tape them together 🟨
-Side by side. Wrap tape around the middle.
+Two tubes side by side. Wrap tape around the middle.
 
 ### 2️⃣ Decorate 🎨
 Colors, stripes, your name!
 
-### 3️⃣ Add a strap 🧶
-Poke a hole on each outside edge. Tie on a string long enough to go over your head.
+### 3️⃣ Strap (optional) 🧶
+Poke a hole near the top of each outside edge. Tie on a loose string.
 
 ### 4️⃣ Go exploring 🌳
 Look through them. What can you spot?
+
+## 👫 Two Kids
+- 🔭 Each kid makes their own pair.
+- 🧶 **Strap safety:** keep it loose, and **take it off** before climbing or rough play. No strap is totally fine!
+- 🤝 Explorer team: walk together and fill in **one** spotting list between you.
+- 🚶 Stay together where a grown-up can see you.
 
 ## 🎚️ By Age
 🎂 Pick the age. Every age can do the main steps — this is the **extra challenge**.
@@ -43,19 +48,26 @@ Spot 5 things: a bird, a tree, a car, a cloud, a dog 🐶
 - 👀 Real binoculars use lenses to make things bigger. These help you look closely.
 
 ## 🛟 Grown-Up Notes
-- 🧶 Keep the strap loose and short enough not to tangle. Take it off for climbing.
+- 🧶 Neck straps can catch on things. Keep them loose and short, and off for climbing and playgrounds.
 - 😎 Never look at the sun.
 
 ## 🧽 Cleanup
 ✂️ Scraps in recycling
 
 ## 🖨️ Printable
-### 🐦 What I Spotted
+### 🐦 Explorer Spotting List
 
-| 👀 Thing | 📍 Where | 🔢 How many |
-|---|---|---|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| 👀 Thing | 📍 Where | 🧒 Who spotted it | 🔢 How many |
+|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |

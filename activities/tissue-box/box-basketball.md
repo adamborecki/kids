@@ -1,25 +1,36 @@
 # 🏀 Tissue Box Basketball
 
-The box is the hoop. Paper balls are the basketball. **SWISH!** 🏀
+The box is the hoop. Paper balls are the ball. **SWISH!** 🏀
+Play as a team, or try to beat your own record.
 
 ## 🧰 Gather
-- [ ] 🤧 An empty tissue box (the hoop)
-- [ ] 📄 Paper balls (crumple 5)
-- [ ] 🟨 Tape (for lines)
+- [ ] 🤧 An empty tissue box — the hoop (or a shoebox, a bucket, a laundry basket, or a big pot)
+- [ ] 📄 10 paper balls — crumple scrap paper (or 10 rolled-up socks)
+- [ ] 🟨 Tape for the lines (or a shoe, a pillow, or a piece of string on the floor)
 
 ## 👣 Steps
-
 ### 1️⃣ Place the hoop 🤧
-On the floor or a chair, hole facing up.
+On the floor, hole facing up. Against a wall works best.
 
-### 2️⃣ Make lines 🟨
-1-point line (close), 2-point line (middle), 3-point line (far).
+### 2️⃣ Make 3 lines 🟨
+- 1-point line: **2 big steps** from the hoop
+- 2-point line: **4 big steps**
+- 3-point line: **6 big steps**
 
-### 3️⃣ Shoot! 🏀
-5 shots each. In the hole = points!
+### 3️⃣ Take turns 🔁
+5 shots, then the other kid takes 5 shots.
 
-### 4️⃣ Add it up ➕
-Who has the most?
+### 4️⃣ Count points ➕
+In the hole = that line's points. Write them on the scoreboard.
+
+### 5️⃣ Fetch together 🏃
+After each turn, **both** kids pick up the balls.
+
+## 👫 Two Kids
+- 🛑 **Safety rule:** only shoot when the other kid is standing **behind you** — never near the hoop.
+- 📄 Paper balls or socks only. Nothing hard.
+- 🤝 **Team mode (no fighting!):** add both kids' points together. Can your team reach **50 points** in 5 rounds? Beat your team record next time!
+- 🏆 **Versus mode:** only if *both* kids want it. The younger kid may shoot from 1 step closer.
 
 ## 🎚️ By Age
 🎂 Pick the age. Every age can do the main steps — this is the **extra challenge**.
@@ -48,6 +59,7 @@ Use all 3 lines. Add your points.
 
 ## 🛟 Grown-Up Notes
 - 📄 Paper balls are safe indoors. Clear breakables anyway.
+- 🤝 Team mode keeps it friendly when one kid is older or better at throwing.
 
 ## 🧽 Cleanup
 - [ ] 📄 Paper balls into recycling
@@ -56,9 +68,27 @@ Use all 3 lines. Add your points.
 ## 🖨️ Printable
 ### 🏀 Scoreboard
 
-| Player | 1-pt makes | 2-pt makes | 3-pt makes | ⭐ Total |
-|---|---|---|---|---|
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+| Round | Kid 1: ________ | Kid 2: ________ | 🤝 Team total |
+|---|---|---|---|
+| 1 |  |  |  |
+| 2 |  |  |  |
+| 3 |  |  |  |
+| 4 |  |  |  |
+| 5 |  |  |  |
+| 6 |  |  |  |
+| 7 |  |  |  |
+| 8 |  |  |  |
+| 9 |  |  |  |
+| 10 |  |  |  |
+| **Total** |  |  |  |
+
+### 🏆 Team Records
+
+| 📅 Date | 🤝 Team points | 🏆 New record? |
+|---|---|---|
+|  |  | ⬜ |
+|  |  | ⬜ |
+|  |  | ⬜ |
+|  |  | ⬜ |
+|  |  | ⬜ |
+|  |  | ⬜ |

@@ -20,6 +20,9 @@ New families start at **#/start** (linked from a banner on the home page): 12 ea
 plus a **🖨️ PRINT ME** PDF in A4 and US Letter (`print/a4/starter-12.pdf`, `print/letter/starter-12.pdf`).
 The picks live under `"starter"` in `catalog.json`. Rebuild just that pack with `python3 tools/build_docx.py --starter` (needs LibreOffice for the PDF).
 Paper size defaults to A4 except in US/Canada/Mexico/Philippines locales.
+Each of the 12 has a **👫 Two Kids** tab (team modes, turn-taking, safety) and supply swaps, so two siblings can do it at once.
+Printed grids/boards are real images from `python3 tools/make_sheets.py`; add one to an activity with
+`<img class="sheet" src="img/sheets/NAME.png" alt="…" data-in="WIDTH_IN_INCHES">` and force a new printed page with `<div class="page-break"></div>`.
 
 ## 🧑‍🔧 Grown-up help
 Activities that need a box cutter, hot glue, heat, dye, or make a big mess have `"grownup": true` in `catalog.json`.
@@ -80,5 +83,6 @@ catalog.json              ← categories + activity list (time, cleanup, ages)
 activities/<cat>/*.md     ← the content
 img/*.svg  img/png/*.png  ← drawings (PNGs are for the Word files)
 print/{letter,a4}/*.docx  ← generated
-tools/                    ← build_docx.py, render_png.js, new_activities.py
+img/sheets/*.png          ← printed grids, dot boards, hand illusion (tools/make_sheets.py)
+tools/                    ← build_docx.py, render_png.js, new_activities.py, make_sheets.py
 ```

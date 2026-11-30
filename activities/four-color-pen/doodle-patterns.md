@@ -1,35 +1,39 @@
 # 🌀 Rainbow Ripple Doodles
 
-Draw a shape. Trace around it. Click. Trace again. Click. 🔁
+Draw a shape. Trace around it. Switch colors. Trace again. 🔁
 It **ripples** like a pebble in a pond! 🌊
 
 ## 🧰 Gather
-- [ ] 🖊️ 4-color pen
-- [ ] 📄 Paper or the printable
+- [ ] 🖍️ Markers, pens, or crayons — 4 colors (any colors! a 4-color pen works too)
+- [ ] 📄 Paper — the printable has a page for each kid
 
 ## 👣 Steps
-### 1️⃣ Draw a small shape ⚫
-A circle, a heart ❤️, a star ⭐, or your name!
+### 1️⃣ Draw a small shape ✏️
+A circle, a heart ❤️, a star ⭐, or your name — in color 1.
 
-### 2️⃣ Click BLUE 🔵 — trace around it
+### 2️⃣ Color 2: trace around it
 Stay close, like a hug. 🤗
 
-### 3️⃣ Click RED 🔴 — trace around the blue
+### 3️⃣ Color 3: trace around that
 
-### 4️⃣ Click GREEN 🟢 — trace around the red
+### 4️⃣ Color 4: trace around that
 
-### 5️⃣ Click BLACK ⚫ — trace around the green
-
-### 6️⃣ Repeat! 🔁
-🔵 🔴 🟢 ⚫ 🔵 🔴 🟢 ⚫ … until the page is full!
+### 5️⃣ Back to color 1 — and repeat! 🔁
+Color 1, 2, 3, 4, 1, 2, 3, 4… until the page is full!
 
 ### 💡 Fill-in patterns
-Fill some ripples with:
+Fill some rings with:
 - ••••• dots
 - ||||| stripes
 - /\/\/\ zigzags
 - ~~~~~ waves
 - ○○○○ bubbles
+
+## 👫 Two Kids
+- 📄 Each kid gets their own page.
+- 🤫 This one is calm and quiet — great after a busy day.
+- 🤝 **Pass-the-page:** draw one shape, then take turns adding one ring each.
+- 🎶 Put on some calm music while you draw.
 
 ## 🎚️ By Age
 🎂 Pick the age. Every age can do the main steps — this is the **extra challenge**.
@@ -70,11 +74,16 @@ Start with a square, cut a bump from one side, tape it to the opposite side. Tra
 - 🚫 No "wrong" — wobbly ripples look cool too.
 
 ## 🧽 Cleanup
-click the pen closed! 🖊️
+caps back on the markers! 🖍️
 
 ## 🖨️ Printable
-### 🌀 Ripple Pad
-<div class="draw-box big" data-label="✏️ Start with a small shape in the middle"></div>
+### 🌀 Ripple Pad · Kid 1: ____________
+<div class="draw-box big" data-label="Start with a small shape in the middle"></div>
+
+<div class="page-break"></div>
+
+### 🌀 Ripple Pad · Kid 2: ____________
+<div class="draw-box big" data-label="Start with a small shape in the middle"></div>
 
 ### 🔢 Finish the Pattern!
 1. 🔵🔴🔵🔴🔵 ⬜ ⬜
