@@ -1,30 +1,37 @@
-# 📢 Speed Sketch Showdown
+# ✏️ Speed Sketch: Draw & Guess
 
-Draw it FAST. Team shouts guesses. **LOUD!** 📢✏️
+One kid draws FAST ✏️ — the other guesses! 🤔
+Play it 🗣️ **loud** (shout your guesses) or 🤫 **quiet** (whisper or write them).
 
 ## 🧰 Gather
-- [ ] 🖊️ 4-color pen (one per team, or share)
-- [ ] 📄 Lots of paper
-- [ ] 📋 Word cards (printable — cut them out)
-- [ ] ⏱️ Timer (60 seconds)
-- [ ] 👫 2 teams
+- [ ] 🖍️ Pens, markers, or crayons — any colors
+- [ ] 📄 Scrap paper — lots! (The backs of old printouts are perfect.)
+- [ ] ✂️ The word cards (printable) — cut out and folded
+- [ ] 🥣 A bowl or a hat for the cards
+- [ ] ⏱️ A timer (a phone, a kitchen timer, or count to 60)
 
 ## 👣 Steps
+### 1️⃣ Cards in the bowl 🥣
+Fold the word cards. Mix them up.
 
-### 1️⃣ Cut out word cards ✂️
-Fold them. Put them in a bowl.
+### 2️⃣ Drawer picks a card 🎴
+Peek at it. Don't show anyone! 🤫
 
-### 2️⃣ Draw a card 🎴
-The drawer peeks. Shh! 🤫
+### 3️⃣ Start the timer ⏱️
+60 seconds. Draw it! No letters, no numbers, no talking.
 
-### 3️⃣ 60 seconds! ⏱️
-Draw — no letters, no numbers, no talking.
+### 4️⃣ Guesser guesses 🤔
+🗣️ **Loud version:** shout every guess!
+🤫 **Quiet version:** whisper your guesses, or write them on paper.
 
-### 4️⃣ Team guesses 📢
-Shout as many guesses as you want!
+### 5️⃣ Switch 🔁
+Got it — or time's up? Now the guesser draws the next card.
 
-### 5️⃣ Score 🏆
-Correct = 1 point. Switch teams.
+## 👫 Two Kids
+- 🤝 **A team game, not a contest:** one draws, one guesses, then switch. You win or lose **together**.
+- 🎯 Team goal: guess **10 cards**, then try to beat your best time.
+- 🤫 Baby sleeping? Use the quiet version.
+- 💛 No "your drawing is bad!" Fast drawings are *supposed* to be messy. 😄
 
 ## 🎚️ By Age
 🎂 Pick the age. Every age can do the main steps — this is the **extra challenge**.
@@ -52,18 +59,35 @@ Medium words: pizza, rainbow, robot.
 - 🧠 Guessing = your brain matching shapes to ideas super fast.
 
 ## 🛟 Grown-Up Notes
-- 📢 It gets LOUD. Great for family game night, not for a sleeping baby.
-- 🤝 Mix ages on each team.
+- 🗣️ The loud version gets LOUD. Switch to 🤫 quiet mode any time.
+- 👶 Younger kid drawing? Let them pick from the first two rows of cards (the easy words).
 
 ## 🧽 Cleanup
 - [ ] 📄 Recycle drawings (keep the funny ones!)
-- [ ] 🖊️ Click the pen closed!
+- [ ] 🖍️ Caps back on the markers!
 
 ## 🖨️ Printable
 ### 🎴 Word Cards (cut out)
 
 | 🐱 cat | ☀️ sun | 🏠 house | 🐟 fish |
 |---|---|---|---|
-| 🍕 pizza | 🌈 rainbow | 🤖 robot | 🚀 rocket |
+| 🌳 tree | 🚗 car | ⚽ ball | 🌙 moon |
+| 🍎 apple | 🌸 flower | 🍕 pizza | 🌈 rainbow |
+| 🤖 robot | 🚀 rocket | ⛄ snowman | 🕷️ spider |
+| 🚂 train | 🏰 castle | 🚲 bicycle | 🎂 cake |
 | 🏊 swimming | 😴 sleeping | 🤧 sneezing | 💃 dancing |
-| 🌋 volcano | 🎂 birthday | 📚 homework | 🦖 dinosaur |
+| 🦘 jumping | 🪥 brushing teeth | 📖 reading | 😢 crying |
+| 🌋 volcano | 🎈 birthday party | 📚 homework | 🦖 dinosaur |
+| 🌪️ tornado | 🦸 superhero | 💎 treasure | 🏞️ waterfall |
+| 🏕️ camping | 🍦 ice cream | 🦋 butterfly | 🐌 snail |
+
+### 🏆 Team Records
+
+| 📅 Date | 🎴 Cards guessed | ⏱️ Time | 🏆 Best ever? |
+|---|---|---|---|
+|  |  |  | ⬜ |
+|  |  |  | ⬜ |
+|  |  |  | ⬜ |
+|  |  |  | ⬜ |
+|  |  |  | ⬜ |
+|  |  |  | ⬜ |

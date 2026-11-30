@@ -3,25 +3,34 @@
 Make a parachute from **one tissue** 🪂 … how slowly can it fall?
 
 ## 🧰 Gather
-- [ ] 🤧 Tissues
-- [ ] 🧵 Thread or thin string
+- [ ] 🤧 4 tissues — 2 per kid (or paper napkins, or a plastic grocery bag cut into squares)
+- [ ] 🧵 Thread, thin string, or dental floss
 - [ ] 🟨 Tape
-- [ ] 🧸 A tiny toy or a paperclip (the jumper)
-- [ ] ⏱️ Timer
+- [ ] 🧸 2 tiny "jumpers" — a paperclip, a LEGO person, or a small toy
+- [ ] ⏱️ A timer (a phone, or count "one-Mississippi, two-Mississippi…")
+- [ ] ✂️ Scissors
 
 ## 👣 Steps
-
 ### 1️⃣ Cut 4 strings 🧵
-All the same length (about 25 cm).
+All the same length — about as long as your arm from elbow to fingertips.
 
-### 2️⃣ Tape to corners 🟨
-One string to each corner of the tissue.
+### 2️⃣ Tape to the corners 🟨
+Tape one string to each corner of the tissue.
 
 ### 3️⃣ Attach the jumper 🧸
-Tie all 4 strings to the toy or paperclip.
+Tie all 4 strings to your toy or paperclip.
 
 ### 4️⃣ Drop it! 🪂
-From the same height every time (top of a couch, held high). Time the fall.
+Stand up straight and hold it up high. Let go! Drop from the same height every time.
+
+### 5️⃣ Time it ⏱️
+How many seconds until it lands?
+
+## 👫 Two Kids
+- 🪂 Each kid builds their own parachute.
+- ⏱️ Take turns: one drops, the other times. Then switch.
+- 🛑 **Safety:** drop while standing on the floor with your arm up high. No chairs, beds, or stairs — a grown-up can drop from the stairs for a big drop.
+- 🤝 Team challenge: together, build a parachute that falls for **3 seconds** or more!
 
 ## 🎚️ By Age
 🎂 Pick the age. Every age can do the main steps — this is the **extra challenge**.
@@ -53,11 +62,17 @@ Drop with and without the parachute. Which is slower?
 🧵 Save your best parachute
 
 ## 🖨️ Printable
-### 🪂 Drop Results
+### 🪂 Drop Results (seconds)
 
-| Design | Try 1 ⏱️ | Try 2 ⏱️ | Try 3 ⏱️ | Average |
-|---|---|---|---|---|
-| No parachute | | | | |
-| 1 tissue | | | | |
-| 2 tissues | | | | |
-| With center hole | | | | |
+| Design | Kid 1: ______ | Kid 2: ______ | Notes |
+|---|---|---|---|
+| No parachute |  |  |  |
+| 1 tissue |  |  |  |
+| 2 tissues |  |  |  |
+| With a hole in the middle |  |  |  |
+| Longer strings |  |  |  |
+| Heavier jumper |  |  |  |
+| Our idea: ________ |  |  |  |
+| Our idea: ________ |  |  |  |
+
+🏆 **Slowest parachute:** ______________________

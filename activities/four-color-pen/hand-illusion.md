@@ -1,29 +1,40 @@
 # ✋ 3D Hand Illusion
 
 Trace your hand… draw some lines… and it **pops off the page!** ✋🤯
+Here's what yours will look like:
+
+<img class="sheet" src="img/sheets/hand-example.png" alt="Finished 3D hand illusion: colored lines that hump up over a hand shape" data-in="3.2">
 
 ## 🧰 Gather
-- [ ] 🖊️ 4-color pen
-- [ ] ✏️ Pencil
-- [ ] 📄 Paper
-- [ ] 📏 Ruler
+- [ ] ✏️ A pencil, for tracing
+- [ ] 🖍️ Markers or felt pens — 4 colors (any colors! a 4-color pen works too)
+- [ ] 📄 Paper — one sheet per kid (the printable has a page each)
+- [ ] 📏 A ruler (or the straight edge of a book or cereal box)
+- [ ] 🧽 An eraser
 
 ## 👣 Steps
+<img class="sheet" src="img/sheets/hand-steps.png" alt="Three steps: trace your hand, draw lines that stop at the edge, then hump the lines over the hand" data-in="6.4">
 
 ### 1️⃣ Trace your hand ✏️
-Light pencil. Fingers spread.
+Lay your hand flat with your fingers apart. Trace around it **lightly** in pencil.
 
 ### 2️⃣ Draw straight lines 📏
-Across the paper, every finger-width apart. **Stop** at the hand outline.
+Use the ruler. Draw a line across the page, about one finger apart. **Stop** when you touch the hand outline — then start again on the other side!
 
-### 3️⃣ Arch over the hand 🌈
-Inside the hand, connect each line with a curved **hump**.
+### 3️⃣ Hump over the hand ⛰️
+Inside the hand, connect each line with a curved **hump**, like a little hill.
 
 ### 4️⃣ Color the lines 🎨
-Rotate colors: ⚫🔵🔴🟢⚫🔵🔴🟢
+Go over each line in a color: color 1, color 2, color 3, color 4 — then repeat.
 
 ### 5️⃣ Erase the pencil ✨
-It looks 3D!
+Erase the hand outline. Now look — it pops up! 🤯
+
+## 👫 Two Kids
+- ✋ Each kid traces **their own** hand — or trace each other's hand (gently!).
+- 📏 Only one ruler? Take turns: draw 3 lines, then pass it.
+- 🎨 Compare: whose hand looks the most 3D? (Bigger humps = more pop!)
+- 🤝 Team mode: trace both your hands on ONE big paper and do the lines together.
 
 ## 🎚️ By Age
 🎂 Pick the age. Every age can do the main steps — this is the **extra challenge**.
@@ -51,8 +62,13 @@ All 4 colors in a repeating pattern.
 - 📏 Lines closer together = smoother look.
 
 ## 🧽 Cleanup
-🖊️ Click the pen closed!
+🖍️ Caps back on the markers!
 
 ## 🖨️ Printable
-### ✋ Illusion Page
-<div class="draw-box big" data-label="✋ Trace your hand here"></div>
+### ✋ Illusion Page · Kid 1: ____________
+<div class="draw-box big" data-label="Trace your hand here"></div>
+
+<div class="page-break"></div>
+
+### ✋ Illusion Page · Kid 2: ____________
+<div class="draw-box big" data-label="Trace your hand here"></div>

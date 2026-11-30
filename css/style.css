@@ -310,6 +310,9 @@ table.grid-table th, table.grid-table td { width: 2.2em; height: 2.2em; padding:
 .draw-box.small { min-height: 120px; }
 .draw-box.big { min-height: 380px; }
 .draw-box[data-label]::before { content: attr(data-label); font: 600 1rem var(--head); color: var(--ink-soft); }
+img.sheet { display: block; width: 100%; max-width: 440px; height: auto; margin: 12px auto; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.page-break { display: none; }
+img.sheet[data-in^="6"] { max-width: 680px; }
 .panels { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .panels .draw-box { margin: 0; min-height: 200px; }
 
@@ -354,7 +357,9 @@ table.grid-table th, table.grid-table td { width: 2.2em; height: 2.2em; padding:
   .section > h2:first-child { border-bottom: 2px solid #ddd; padding-bottom: 2pt; }
   .section.printable { break-before: page; }
   h2, h3 { break-after: avoid; }
-  li, tr, .draw-box, pre, blockquote { break-inside: avoid; }
+  li, tr, .draw-box, pre, blockquote, img.sheet { break-inside: avoid; }
+  img.sheet { border: none; max-width: 100%; }
+  .page-break { display: block; break-after: page; }
   .intro-box { background: none; border: 2px solid #ddd; }
   .act-card { box-shadow: none; break-inside: avoid; }
   .badge { border: 1px solid #ccc; }

@@ -9,7 +9,7 @@
     "players": {"solo": "👤 Solo", "group": "👥 Group"},
     "ages": [6, 7, 8, 9, 10, 11]
   },
-  "starter": {"title": "Best 12 to Start", "intro": "Never tried any of these? **Start here.** ⭐\n\n✅ No grown-up tools\n✅ 25 minutes or less\n✅ Little or no cleanup\n✅ Stuff every house has\n\n🛒 **All you need:** paper · pens or crayons · tape · string · an empty tissue box · 2 toilet paper rolls · an egg carton · tissues\n\n🖊️ No 4-color pen? **Any pens or crayons work.**", "picks": ["four-color-pen/squiggle-game", "tissue-box/box-basketball", "four-color-pen/pixel-art", "tissue-box/feely-box", "four-color-pen/speed-sketch", "four-color-pen/hand-illusion", "four-color-pen/dots-and-boxes", "tissue-box/tissue-parachute", "paper-towel-roll/binoculars", "egg-carton/carton-toss", "four-color-pen/doodle-patterns", "tissue-box/question-box"]},
+  "starter": {"title": "Best 12 to Start", "intro": "Never tried any of these? **Start here.** ⭐\n\n👫 Every one works for **2 kids at once** — with team modes, so nobody has to lose.\n\n✅ No grown-up tools\n✅ 25 minutes or less\n✅ Little or no cleanup\n✅ Stuff every house has\n\n🛒 **All you need:** paper · pens, markers or crayons (**any colors** — no special pen needed) · tape · string or thread · an empty tissue box (or a shoebox) · 4 toilet paper rolls (or rolled-up paper) · an egg carton (or a muffin tin) · tissues (or paper napkins)\n\n📋 Each activity lists **swaps** for anything you don't have.", "picks": ["four-color-pen/squiggle-game", "tissue-box/question-box", "tissue-box/box-basketball", "four-color-pen/pixel-art", "tissue-box/feely-box", "four-color-pen/speed-sketch", "four-color-pen/hand-illusion", "four-color-pen/dots-and-boxes", "tissue-box/tissue-parachute", "paper-towel-roll/binoculars", "egg-carton/carton-toss", "four-color-pen/doodle-patterns"]},
   "categories": [
     {
       "id": "spray-bottle",
@@ -94,7 +94,7 @@
       "activities": [
         { "id": "make-a-map", "name": "Make-a-Map", "emoji": "🗺️", "minutes": 40, "cleanup": 0, "noise": 0, "where": ["indoor"], "players": ["solo", "group"], "ages": [6, 11] },
         { "id": "color-story", "name": "Four-Color Story", "emoji": "📚", "minutes": 20, "cleanup": 0, "noise": 2, "where": ["indoor", "outdoor"], "players": ["solo", "group"], "ages": [6, 11] },
-        { "id": "dots-and-boxes", "name": "4-Player Dots & Boxes", "emoji": "🔲", "minutes": 15, "cleanup": 0, "noise": 1, "where": ["indoor", "outdoor"], "players": ["group"], "ages": [6, 11] },
+        { "id": "dots-and-boxes", "name": "Dots & Boxes", "emoji": "🔲", "minutes": 15, "cleanup": 0, "noise": 1, "where": ["indoor", "outdoor"], "players": ["group"], "ages": [6, 11] },
         { "id": "doodle-patterns", "name": "Rainbow Ripple Doodles", "emoji": "🌀", "minutes": 15, "cleanup": 0, "noise": 0, "where": ["indoor", "outdoor"], "players": ["solo"], "ages": [6, 11] },
         { "id": "pixel-art", "name": "Pixel Art Grid", "emoji": "🟥", "minutes": 25, "cleanup": 0, "noise": 0, "where": ["indoor"], "players": ["solo"], "ages": [6, 11] },
         { "id": "four-panel-comic", "name": "Four-Panel Comic", "emoji": "🦸", "minutes": 40, "cleanup": 0, "noise": 0, "where": ["indoor"], "players": ["solo"], "ages": [6, 11] },
@@ -116,7 +116,7 @@
         { "id": "morse-code", "name": "Morse Code Messages", "emoji": "📡", "minutes": 20, "cleanup": 0, "noise": 2, "where": ["indoor"], "players": ["group"], "ages": [8, 11] },
         { "id": "flip-book", "name": "Sticky Note Flip Book", "emoji": "🎞️", "minutes": 40, "cleanup": 0, "noise": 0, "where": ["indoor"], "players": ["solo"], "ages": [8, 11] },
         { "id": "hand-illusion", "name": "3D Hand Illusion", "emoji": "✋", "minutes": 20, "cleanup": 0, "noise": 0, "where": ["indoor"], "players": ["solo"], "ages": [7, 11] },
-        { "id": "speed-sketch", "name": "Speed Sketch Showdown", "emoji": "📢", "minutes": 20, "cleanup": 0, "noise": 3, "where": ["indoor"], "players": ["group"], "ages": [6, 11] }
+        { "id": "speed-sketch", "name": "Speed Sketch: Draw & Guess", "emoji": "✏️", "minutes": 20, "cleanup": 0, "noise": 2, "where": ["indoor"], "players": ["group"], "ages": [6, 11] }
       ]
     },
     {

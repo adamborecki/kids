@@ -1,28 +1,34 @@
 # 〰️ The Squiggle Game
 
 I draw a squiggle. You turn it into **something!** 〰️ → 🐉
+No winners, no losers — just silly pictures you make together. 😄
 
 ## 🧰 Gather
-- [ ] 🖊️ 4-color pen
-- [ ] 📄 Paper (the printable has boxes)
-- [ ] 👫 2+ players
+- [ ] 🖍️ Pens, markers, or crayons — any colors! (A 4-color pen works too.)
+- [ ] 📄 Paper — the printable has 8 boxes (or fold any paper into 4 squares)
+- [ ] 👫 2 players: 2 kids, or a kid + a grown-up
 
 ## 👣 Steps
-
-### 1️⃣ Squiggle ⚫
-Player 1 draws a random squiggle in black. Any shape!
+### 1️⃣ Squiggle 〰️
+Player 1 picks **one** color and draws a quick wiggly line in a box. Any shape!
 
 ### 2️⃣ Turn it 🔄
-Player 2 turns the paper any way they like.
+Player 2 may turn the paper any way they like.
 
-### 3️⃣ Make it something 🔵🔴🟢
-Use the other colors to turn the squiggle into a picture.
+### 3️⃣ Make it something 🎨
+Player 2 picks **different** colors and turns the squiggle into a picture. A dragon? A shoe? A grumpy cloud?
 
 ### 4️⃣ Name it 📛
-Give it a title!
+Write a title in the box.
 
 ### 5️⃣ Switch 🔁
-Now you squiggle for them.
+Now Player 2 squiggles and Player 1 draws.
+
+## 👫 Two Kids
+- 🤝 **No points, no winner.** You make the pictures *together*.
+- 🔁 Take turns: squiggle → draw → switch.
+- 😂 Rule: **every** idea is a good idea. No "that doesn't look like a dog!"
+- 🎯 Team goal: fill all 8 boxes on the printable.
 
 ## 🎚️ By Age
 🎂 Pick the age. Every age can do the main steps — this is the **extra challenge**.
@@ -54,13 +60,23 @@ Add a title to every picture.
 - 🍽️ Perfect restaurant game while waiting for food.
 
 ## 🧽 Cleanup
-🖊️ Click the pen closed!
+🖍️ Caps back on the markers!
 
 ## 🖨️ Printable
-### 〰️ Squiggle Boxes
+### 〰️ Squiggle Boxes · page 1
 <div class="panels">
 <div class="draw-box" data-label="1 · Title: ________"></div>
 <div class="draw-box" data-label="2 · Title: ________"></div>
 <div class="draw-box" data-label="3 · Title: ________"></div>
 <div class="draw-box" data-label="4 · Title: ________"></div>
+</div>
+
+<div class="page-break"></div>
+
+### 〰️ Squiggle Boxes · page 2
+<div class="panels">
+<div class="draw-box" data-label="5 · Title: ________"></div>
+<div class="draw-box" data-label="6 · Title: ________"></div>
+<div class="draw-box" data-label="7 · Title: ________"></div>
+<div class="draw-box" data-label="8 · Title: ________"></div>
 </div>

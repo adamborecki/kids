@@ -1,26 +1,34 @@
 # ❓ Dinner Question Box
 
-Pull a question 🎲 Everyone answers. Best dinner talk ever! 🍽️
+Pull a question 🎲 Everyone answers. The best dinner talk ever! 🍽️
+No winners — just getting to know each other better. 💛
 
 ## 🧰 Gather
-- [ ] 🤧 An empty tissue box
-- [ ] 📝 Paper slips
-- [ ] 🖊️ Pen
-- [ ] 🎨 Markers to decorate
+- [ ] 🤧 An empty tissue box (or a jar, a hat, a bowl, or a cereal box)
+- [ ] ✂️ The question cards (printable) — or paper slips + a pencil
+- [ ] 🎨 Markers or stickers to decorate the box (optional)
 
 ## 👣 Steps
+### 1️⃣ Cut out the cards ✂️
+Cut the printable into cards. Fold each one in half.
 
-### 1️⃣ Write questions 📝
-One question per slip. Fold it. In the box!
+### 2️⃣ Fill the box 🤧
+Drop them all in. Shake it!
 
-### 2️⃣ At dinner 🍽️
-Someone pulls a slip and reads it.
+### 3️⃣ At dinner 🍽️
+One person pulls a card and reads it out loud.
 
-### 3️⃣ Everyone answers 🗣️
-Go around the table. No wrong answers!
+### 4️⃣ Everyone answers 🗣️
+Go around the table. The reader answers **last**.
 
-### 4️⃣ Add new ones 🔁
-Anyone can add questions anytime.
+### 5️⃣ Add your own ✏️
+The blank cards are for your own questions!
+
+## 👫 Two Kids
+- 🔁 Take turns being the **reader** — one kid on odd days, the other on even days.
+- 🙊 Anyone can say "pass" once per meal.
+- 👂 When someone answers, everyone listens. No interrupting!
+- ❌ No making fun of an answer. Silly is great; mean is not.
 
 ## 🎚️ By Age
 🎂 Pick the age. Every age can do the main steps — this is the **extra challenge**.
@@ -54,10 +62,24 @@ Write 5 questions of your own.
 📝 Put the slips back in
 
 ## 🖨️ Printable
-### ❓ Starter Questions (cut out)
+### ❓ Question Cards (cut out)
 
 | 🦸 What superpower would you pick? | 🍕 What's the best food ever invented? |
 |---|---|
-| **😂 What made you laugh today?** | **🏝️ Where would you go tomorrow if you could?** |
-| **🐶 If you were an animal, which one?** | **🤔 Would you rather fly or be invisible?** |
-| **🌟 What are you proud of this week?** | **👶 What do you remember from being little?** |
+| 😂 What made you laugh today? | 🏝️ If you could go anywhere tomorrow, where would you go? |
+| 🐶 If you were an animal, which one would you be? | 🤔 Would you rather fly or be invisible? |
+| 🌟 What are you proud of this week? | 👶 What do you remember from being little? |
+| 🎁 What's the best present you ever got? | 😨 What's something scary you did anyway? |
+| 🧑‍🍳 If you ran a restaurant, what would be on the menu? | 🏠 What would your dream bedroom have in it? |
+| 📚 What book or show would you tell a friend about? | 🤖 If you invented a robot, what would it do? |
+| 🌧️ What's the best thing to do on a rainy day? | 🎉 What should our family do this weekend? |
+| 🧓 What would you like to ask Grandma or Grandpa? | 💪 What are you getting better at? |
+| 🐉 If you had a pet dragon, what would you name it? | 🍦 Invent a new ice cream flavor! |
+| 🎤 What song makes you want to dance? | 😊 Who was kind to you today? |
+| 🙋 Who could you be kind to tomorrow? | 🔮 What will you be doing when you're 20? |
+| 🧸 What toy would you never give away? | 🌎 If you made one rule for the whole world, what would it be? |
+| ⏰ If you had one extra hour today, what would you do? | 🎨 What's your favorite color, and why? |
+| 🦁 Would you rather be super strong or super fast? | 🍽️ What's the yummiest thing we eat at home? |
+| 🤝 What makes a good friend? | 😴 What was your best dream ever? |
+| ✏️ ________________ | ✏️ ________________ |
+| ✏️ ________________ | ✏️ ________________ |

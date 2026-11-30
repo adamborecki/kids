@@ -36,6 +36,8 @@ INK = RGBColor(0x1F, 0x2A, 0x44)
 BOX_HEIGHT = {"small": 1.6, "": 2.6, "big": 4.6}  # inches
 
 DRAW_BOX = re.compile(r'<div class="draw-box(?: (\w+))?"(?: data-label="([^"]*)")?></div>')
+IMG = re.compile(r'<img [^>]*src="([^"]+)"[^>]*data-in="([\d.]+)"[^>]*>')
+PAGE_BREAK = '<div class="page-break"></div>'
 PANELS = re.compile(r'<div class="panels">\s*((?:<div class="draw-box[^>]*></div>\s*)+)</div>')
 
 
@@ -72,6 +74,8 @@ def prep(text):
         labels = [lbl or "" for _, lbl in DRAW_BOX.findall(m.group(1))]
         return "DRAWGRID::" + "|".join(labels)
     text = PANELS.sub(panels, text)
+    text = IMG.sub(lambda m: f"IMAGE::{m.group(1)}::{m.group(2)}", text)
+    text = text.replace(PAGE_BREAK, "PAGEBREAK::")
     return DRAW_BOX.sub(lambda m: f"DRAWBOX::{m.group(1) or ''}::{m.group(2) or ''}", text)
 
 
@@ -261,9 +265,18 @@ def finish(path, printable_break=True):
         header = [c.text.strip() for c in tbl.rows[0].cells]
         full_width(tbl, COLUMN_PCTS.get(tuple(header)))
     first_h1 = True
+    break_next = False
     for para in list(doc.paragraphs):
         text = para.text.strip()
         style = para.style.name if para.style is not None else ""
+        if text == "PAGEBREAK::":
+            # Break before the *next* paragraph instead, so a full page never spills into a blank one.
+            para._p.getparent().remove(para._p)
+            break_next = True
+            continue
+        if break_next:
+            para.paragraph_format.page_break_before = True
+            break_next = False
         if style == "Heading 1":
             if not first_h1:
                 para.paragraph_format.page_break_before = True
@@ -276,11 +289,15 @@ def finish(path, printable_break=True):
         elif text.startswith("DRAWGRID::"):
             box_table(doc, para, text.split("::", 1)[1].split("|"), 2, 3.9)
         elif text.startswith("IMAGE::"):
-            img = ROOT / text.split("::", 1)[1]
+            _, src, *size = text.split("::")
+            img = ROOT / src
             for r in list(para.runs):
                 r._r.getparent().remove(r._r)
             if img.exists():
-                para.add_run().add_picture(str(img), width=Inches(2.4))
+                para.alignment = 1  # centered
+                para.paragraph_format.keep_together = True
+                para.add_run().add_picture(str(img), width=Inches(float(size[0]) if size else 2.4))
+
     doc.save(str(path))
 
 
