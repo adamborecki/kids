@@ -15,6 +15,12 @@ Picture-first activities for kids, built from stuff in the kitchen drawer:
 
 **200 activities** in all. The full list lives in `catalog.json`.
 
+## ⭐ Best 12 to Start
+New families start at **#/start** (linked from a banner on the home page): 12 easy, quick, low-cleanup activities that only need everyday stuff,
+plus a **🖨️ PRINT ME** PDF in A4 and US Letter (`print/a4/starter-12.pdf`, `print/letter/starter-12.pdf`).
+The picks live under `"starter"` in `catalog.json`. Rebuild just that pack with `python3 tools/build_docx.py --starter` (needs LibreOffice for the PDF).
+Paper size defaults to A4 except in US/Canada/Mexico/Philippines locales.
+
 ## 🧑‍🔧 Grown-up help
 Activities that need a box cutter, hot glue, heat, dye, or make a big mess have `"grownup": true` in `catalog.json`.
 They show a yellow **🧑‍🔧 Grown-up help** badge, and the 🧑‍🔧 Help filter can show only "Kids can lead" activities.

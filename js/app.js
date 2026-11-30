@@ -164,8 +164,9 @@
     return paint;
   }
 
-  const card = ({ cat, a }, showCat) => `
+  const card = ({ cat, a }, showCat, num) => `
     <a class="act-card" href="#/${cat.id}/${a.id}" style="--c:${cat.color}">
+      ${num ? `<span class="num" aria-hidden="true">${num}</span>` : ""}
       <span class="act-emoji" aria-hidden="true">${a.emoji}</span>
       <div>
         ${showCat ? `<div class="act-cat">${cat.emoji} ${esc(cat.name)}</div>` : ""}
@@ -214,6 +215,13 @@
         <h1>Pick a thing! 👇</h1>
         <p>Grab it from the drawer. Find a fun thing to do. 🎉</p>
       </section>
+      ${catalog.starter ? `
+      <a class="starter-banner" href="#/start">
+        <span class="sb-star" aria-hidden="true">⭐</span>
+        <span class="sb-text"><b>New here? Start with the ${esc(catalog.starter.title.replace(/ to Start$/, ""))}</b>
+          <small>Easy · quick · almost no cleanup · 🖨️ PRINT ME pack</small></span>
+        <span class="sb-go" aria-hidden="true">▶</span>
+      </a>` : ""}
       <div class="cat-grid">
         ${catalog.categories.map((c) => `
           <a class="cat-card" href="#/${c.id}" style="--c:${c.color}">
@@ -255,6 +263,31 @@
     const list = app.querySelector(".act-list");
     onAge = filterPanel(app.querySelector(".filters-slot"), cat.activities.map((a) => ({ cat, a })),
       (hits) => { list.innerHTML = hits.length ? hits.map((p) => card(p, false)).join("") : emptyMsg; });
+    setPaper(paper());
+  }
+
+  function renderStarter() {
+    const st = catalog.starter;
+    document.title = `${st.title} · The Fun Drawer`;
+    app.style.setProperty("--c", "#E8A100");
+    const picks = st.picks.map((id) => {
+      const [c, a] = id.split("/");
+      const cat = catalog.categories.find((x) => x.id === c);
+      return { cat, a: cat.activities.find((x) => x.id === a) };
+    });
+    app.innerHTML = `
+      <nav class="crumbs"><a href="#/">🏠 Home</a> › ⭐ ${esc(st.title)}</nav>
+      <header class="starter-head">
+        <h1>⭐ ${esc(st.title)}</h1>
+        <div class="intro">${md(st.intro)}</div>
+      </header>
+      <section class="print-me">
+        <a class="btn primary big" href="print/a4/starter-12.pdf" target="_blank" rel="noopener">🖨️ PRINT ME · A4</a>
+        <a class="btn big" href="print/letter/starter-12.pdf" target="_blank" rel="noopener">🖨️ PRINT ME · US Letter</a>
+        <p>One PDF with all 12: what you need, the steps, a level for each age, and the worksheets.</p>
+      </section>
+      <ol class="act-list starter-list">${picks.map((p, i) => `<li>${card(p, true, i + 1)}</li>`).join("")}</ol>
+      <p class="actions" style="margin-top:18px">📄 Prefer Word? ${wordLink("starter-12", "Best 12")} ${paperToggle()}</p>`;
     setPaper(paper());
   }
 
@@ -442,13 +475,15 @@
     const act = cat && cat.activities.find((a) => a.id === aId);
     if (act) renderActivity(cat, act);
     else if (cat) renderCategory(cat);
+    else if (cId === "start" && catalog.starter) renderStarter();
     else renderHome();
     window.scrollTo(0, 0);
     app.focus({ preventScroll: true });
   }
 
   async function init() {
-    setPaper(store.get(KEYS.paper) || "letter");
+    // US/Canada/Mexico/Philippines use Letter paper; nearly everywhere else (Australia too) uses A4.
+    setPaper(store.get(KEYS.paper) || (/^(en-US|en-CA|es-MX|en-PH|fil)/i.test(navigator.language || "") ? "letter" : "a4"));
     try {
       catalog = await fetch("catalog.json").then((r) => r.json());
     } catch {
